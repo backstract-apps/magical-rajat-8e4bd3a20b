@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: magical-rajat-8e4bd3a20b-srv
+  namespace: apps-release
+spec:
+  selector:
+    app: magical-rajat-8e4bd3a20b
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
